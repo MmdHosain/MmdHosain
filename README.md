@@ -44,14 +44,11 @@ Here are some of the pinned repositories I've created or contributed to:
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MmdHosain&show_icons=true&theme=tokyonight&hide_border=true" alt="MmdHosain's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MmdHosain&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/MmdHosain?cardType=level&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
 
 ---
 
 ### 📫 Let's Connect!
 - 👤 Follow me here on GitHub: [@MmdHosain](https://github.com/MmdHosain)
-- 📧 Email: *(Add your email address here!)*
-- 💼 LinkedIn: *(Add your LinkedIn URL here!)*
+- 📧 Email: [mmdhosainjaafari@gmail.com](mmdhosainjaafari@gmail.com)
+- 💼 LinkedIn: [@mmdho3ain](https://www.linkedin.com/in/mmdho3ain/)
